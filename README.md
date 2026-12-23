@@ -2,7 +2,7 @@
 
 A coffee shop business sim that runs as an installable web app on iPhone and iPad (Safari, Add to Home Screen), laid out like Coffee Inc 2. Phase 3: a coffee company across three cities, with headquarters, plantations, investments, and a stock listing.
 
-Play it at https://s1xinch.github.io/Coffee-Inc-3/ (deployed from `main` by GitHub Pages).
+Play it at https://cmdr-duckworthy.github.io/Coffee-Inc-3/ (deployed from `main` by GitHub Pages).
 
 ## What's in the game right now
 
